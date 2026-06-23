@@ -13,7 +13,17 @@
       "Bash(PUBLIC_URL=https://scopeambassador-backend.sumagodemo.com node -e 'process.env.PUBLIC_URL=\"https://scopeambassador-backend.sumagodemo.com\";const e=require\\(\"./src/config/env\"\\);console.log\\(\"prod upload url:\", `${e.publicUrl}/uploads/abc.png`\\);')",
       "Bash(node -e 'const e=require\\(\"./src/config/env\"\\);console.log\\(\"dev  upload url:\", `${e.publicUrl}/uploads/abc.png`\\);')",
       "Bash(node -e \"console.log\\(require\\('./package.json'\\).scripts\\)\")",
-      "Bash(node -e ' *)"
+      "Bash(node -e ' *)",
+      "Bash(mkdir -p backend/database/migrations)",
+      "Bash(cp database/schema.sql backend/database/schema.sql)",
+      "Bash(cp database/seed.sql backend/database/seed.sql)",
+      "Bash(cp database/seed.location.sql backend/database/seed.location.sql)",
+      "Bash(cp database/migrations/001_location_hierarchy.sql backend/database/migrations/001_location_hierarchy.sql)",
+      "Bash(node -c src/scripts/migrate.js)",
+      "Bash(node -c src/scripts/seed.js)",
+      "Bash(git check-ignore *)",
+      "Bash(node -c src/config/database.js)",
+      "Bash(node -c src/scripts/runSql.js)"
     ]
   }
 }
