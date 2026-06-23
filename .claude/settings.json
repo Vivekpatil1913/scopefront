@@ -5,7 +5,15 @@
       "Bash(sed -n '/CREATE TABLE districts/,/\\);/p' database/schema.sql)",
       "Bash(grep -nA18 \"createProfile\" repositories/user.repository.js)",
       "Bash(grep -nA20 \"register\" validations/auth.validation.js)",
-      "Bash(grep -nA22 \"findProfileById\" repositories/user.repository.js)"
+      "Bash(grep -nA22 \"findProfileById\" repositories/user.repository.js)",
+      "Bash(node -c src/app.js)",
+      "Bash(node -c src/config/env.js)",
+      "Bash(CLIENT_URL='http://localhost:5173, https://scopeambassador-web.sumagodemo.com/' node -e ' *)",
+      "Bash(node -c src/controllers/upload.controller.js)",
+      "Bash(PUBLIC_URL=https://scopeambassador-backend.sumagodemo.com node -e 'process.env.PUBLIC_URL=\"https://scopeambassador-backend.sumagodemo.com\";const e=require\\(\"./src/config/env\"\\);console.log\\(\"prod upload url:\", `${e.publicUrl}/uploads/abc.png`\\);')",
+      "Bash(node -e 'const e=require\\(\"./src/config/env\"\\);console.log\\(\"dev  upload url:\", `${e.publicUrl}/uploads/abc.png`\\);')",
+      "Bash(node -e \"console.log\\(require\\('./package.json'\\).scripts\\)\")",
+      "Bash(node -e ' *)"
     ]
   }
 }
