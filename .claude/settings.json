@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sed -n '/CREATE TABLE states/,/\\);/p' database/schema.sql)",
+      "Bash(sed -n '/CREATE TABLE districts/,/\\);/p' database/schema.sql)",
+      "Bash(grep -nA18 \"createProfile\" repositories/user.repository.js)",
+      "Bash(grep -nA20 \"register\" validations/auth.validation.js)",
+      "Bash(grep -nA22 \"findProfileById\" repositories/user.repository.js)"
+    ]
+  }
+}
